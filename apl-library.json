@@ -1,20 +1,20 @@
 {
-  "name": "pkginfo2",
-  "package": "pkginfo2",
-  "version": "1.0.0",
-  "title": "مكتبة pkginfo2 — مكتبة pkginfo2 للغة APL للغة APL",
-  "description": "مكتبة pkginfo2 للغة APL. كلمات عربية للغة APL تلف حزمة pkginfo2.",
-  "entry": "pkginfo2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pkginfo2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pkginfo2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pkginfo2"
+ "name": "pkginfo2",
+ "package": "pkginfo2",
+ "version": "1.0.0",
+ "title": "مكتبة pkginfo2 للغة APL",
+ "description": "مكتبة pkginfo2 للغة APL. كلمات عربية للغة APL تلف حزمة pkginfo2.",
+ "entry": "pkginfo2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pkginfo2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pkginfo2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pkginfo2"
 }
